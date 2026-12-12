@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+pyarrow
+sentence-transformers
+pypdf
+python-docx
+torch
